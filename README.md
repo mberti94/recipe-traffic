@@ -1,18 +1,17 @@
-# Recipe site traffic: which recipes bring high traffic?
+# A simple business problem: which recipes bring more traffic on a foodie website?
 
 By Maria Berti.
 
-This project was originally carried out for the DataCamp Data Scientist Professional certification. The original data are not published: this repository presents an analogous version of the same analysis on a **synthetic data set** (`data/raw/recipe_site_traffic_synthetic.csv`), so all numbers and figures refer to synthetic data.
+This project was originally carried out for the DataCamp Data Scientist Professional certification. This repository presents an analogous version of the same analysis on a **synthetic data set** (`data/raw/recipe_site_traffic_synthetic.csv`) created to mimic the original data.
 
-- **Start here:** [`summary.ipynb`](summary.ipynb), a short summary with the main figures and results.
-- **Explore the data:** [`explorer/index.html`](explorer/index.html), an interactive page (filter by category and servings, nutrient distributions, recipe table).
-- **Details:** one folder per step, each with Python scripts, notebooks and figures.
+- **Start here:** [`summary.ipynb`](summary.ipynb), a short summary of the project.
+- **Explore the project interactively:** [`explorer/index.html`](explorer/index.html).
 
-## Main results
+## Description
 
-- `category` is the main driver of high traffic (Vegetable, Pork, Potato > 90%; Beverages 5%); nutrients and servings add little.
-- Logistic regression (baseline) vs decision tree (comparison): both reach a test precision of 0.85 (target 80%); the logistic regression ranks recipes better (ROC AUC 0.88 vs 0.82) and is recommended.
-- KPI = share of homepage recipes with high traffic: ~60% now, ~85% expected with the model.
+A recipe website features one recipe on its homepage every day, and a popular recipe can raise traffic to the whole site by up to 40%. The product team wants to know which recipes will bring high traffic, and to pick them correctly at least 80% of the time.
+
+We clean and validate the data, explore which recipe features are linked to traffic, and compare two classification models: a logistic regression and a decision tree. The recipe category turns out to be what matters most: vegetable, pork and potato recipes almost always bring high traffic, beverages almost never, while nutrients and number of servings add little. Both models pick high-traffic recipes correctly 85% of the time, above the 80% target; we recommend the logistic regression, because it also ranks the recipes by category. Finally, we propose a metric for the business to monitor (the share of homepage recipes with high traffic, about 60% today and about 85% expected with the model) and give recommendations for next steps.
 
 ## Reproduce
 

@@ -5,7 +5,7 @@ By Maria Berti.
 This project was originally carried out for the DataCamp Data Scientist Professional certification. This repository presents an analogous version of the same analysis on a **synthetic data set** (`data/raw/recipe_site_traffic_synthetic.csv`) created to mimic the original data.
 
 - **Start here:** [`summary.ipynb`](summary.ipynb), a short summary of the project.
-- **Explore the project interactively:** [`explorer/index.html`](explorer/index.html).
+- **Explore the project interactively:** [live data explorer](https://mberti94.github.io/recipe-traffic/explorer/) (source: [`explorer/index.html`](explorer/index.html)).
 
 ## Description
 
